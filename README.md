@@ -1,2 +1,2 @@
 Repository di aggiornamento del firmware.
-Offerta delle sorgenti GPL: scrivere a roby4free@tuta.io
+Offerta delle sorgenti GPL: per i sorgenti GPL apri una issue in questo repository.
